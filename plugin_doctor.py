@@ -172,7 +172,7 @@ def main():
         for label in labels:
             owners[label].add(name)
 
-    print("LISTED COST  tokens per session for skill and agent descriptions")
+    print("LISTED COST  upper estimate of tokens per session for skill and agent descriptions")
     for plugin_id, (tokens, _, mcp) in sorted(details.items(), key=lambda d: -(d[1][0] or 0)):
         if tokens == 0 and not mcp:
             continue

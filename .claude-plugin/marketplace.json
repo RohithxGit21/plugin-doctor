@@ -1,0 +1,12 @@
+{
+  "name": "plugin-doctor",
+  "description": "Marketplace for the plugin-doctor plugin.",
+  "owner": { "name": "RohithxGit21" },
+  "plugins": [
+    {
+      "name": "plugin-doctor",
+      "source": "./",
+      "description": "See what your Claude Code plugins cost: tokens, hook time, and duplicate skills across every enabled plugin."
+    }
+  ]
+}

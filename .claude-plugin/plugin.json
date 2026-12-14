@@ -1,0 +1,8 @@
+{
+  "name": "plugin-doctor",
+  "version": "0.1.0",
+  "description": "See what your Claude Code plugins cost: tokens, hook time, and duplicate skills across every enabled plugin.",
+  "author": { "name": "RohithxGit21", "url": "https://github.com/RohithxGit21" },
+  "repository": "https://github.com/RohithxGit21/plugin-doctor",
+  "license": "MIT"
+}

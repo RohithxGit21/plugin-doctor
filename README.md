@@ -6,16 +6,35 @@ See what your Claude Code plugins cost you, all at once.
 text that hooks add to the conversation. This tool covers every enabled plugin
 and measures the hooks from your own session history.
 
+## Use it as a Claude Code plugin
+
+Install it from inside Claude Code:
+
+```
+/plugin install plugin-doctor --marketplace RohithxGit21/plugin-doctor
+```
+
+Then run:
+
+```
+/plugin-doctor:check
+```
+
+Claude runs the report and sums up what is worth reviewing. The command runs
+only when you type it.
+
+## Use it as a script
+
 ```bash
 python3 plugin_doctor.py
 ```
 
-Needs Python 3.9 or later and the `claude` command. No other dependencies.
+Both need Python 3.9 or later and the `claude` command. No other dependencies.
 
 ## What it reports
 
 ```
-LISTED COST  tokens per session for skill and agent descriptions
+LISTED COST  upper estimate of tokens per session for skill and agent descriptions
    1,991  caveman@caveman
      641  ponytail@ponytail
 
@@ -35,6 +54,8 @@ SAME NAME  skills and agents that more than one plugin ships
 
 ## Limits
 
+- Listed cost is an upper estimate. `claude plugin details` also counts skills
+  that only you can run, and Claude Code can shorten long descriptions.
 - Hook tokens are estimated at 4 characters per token.
 - MCP tool schemas and module-based (`modules`) hooks are not measured.
 - `a | b` means the plugins use the same command, so the cost belongs to one or
